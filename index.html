@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reelix: Movies and TV shows</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="navbar">
+    <a class="logo" href="#" data-view="home">REELIX</a>
+    <nav>
+      <button data-view="home" class="active">Home</button>
+      <button data-view="tv">TV Shows</button>
+      <button data-view="movie">Movies</button>
+      <button data-view="list">My List <span id="listCount"></span></button>
+    </nav>
+    <input id="search" type="search" placeholder="🔍 Titles, genres" aria-label="Search titles or genres">
+    <div class="avatar" title="Your profile">🙂</div>
+  </header>
+
+  <section id="hero">
+    <div class="hero-content">
+      <h1 id="heroTitle"></h1>
+      <p id="heroMeta"></p>
+      <p id="heroDesc"></p>
+      <button class="btn play" id="heroPlay">▶ Play</button>
+      <button class="btn" id="heroInfo">ⓘ More Info</button>
+    </div>
+  </section>
+
+  <main>
+    <div id="filters" aria-label="Filter by category"></div>
+    <div id="rows"></div>
+  </main>
+
+  <footer>Reelix is a learning project. Artwork is generated, ratings are sample values and the trailer is a placeholder.</footer>
+
+  <dialog id="modal">
+    <button class="close" aria-label="Close">✕</button>
+    <div id="media"></div>
+    <div class="modal-body">
+      <h2 id="mTitle"></h2>
+      <p id="mMeta"></p>
+      <p id="mDesc"></p>
+      <button class="btn play" id="mPlay">▶ Play</button>
+      <button class="btn" id="mList"></button>
+    </div>
+  </dialog>
+
+  <div id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
